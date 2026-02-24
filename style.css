@@ -1,0 +1,313 @@
+/* Configurações Globais e Nova Paleta de Cores */
+:root {
+    --color-primary: #1A237E; /* Índigo Escuro */
+    --color-secondary: #283593; /* Índigo Médio */
+    --color-accent: #00BCD4; /* Ciano Vibrante */
+    --color-warning: #FFD700; /* Dourado para destaque/alerta */
+    --color-whatsapp: #25D366; /* Verde WhatsApp padrão */
+    --color-instagram-start: #fdf497; /* Gradiente Instagram */
+    --color-instagram-middle: #fd5949;
+    --color-instagram-end: #d6249f;
+    
+    --color-background: #F5F7FA; /* Fundo limpo e claro */
+    --color-text: #333333; /* Texto principal */
+    --color-text-light: #f0f0f0; /* Texto claro para fundos escuros */
+    --color-light-gray: #E0E0E0; /* Linhas, bordas leves */
+}
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-text);
+    background-color: var(--color-background);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1200px; /* Aumentado levemente para caber 4 itens melhor */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- ESTILO DE BOTÕES GERAIS --- */
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-whatsapp {
+    background-color: var(--color-whatsapp);
+    color: white;
+    font-size: 1.1em;
+    padding: 16px 45px;
+    border: none;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1DA851;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    background: linear-gradient(rgba(26, 35, 126, 0.85), rgba(40, 53, 147, 0.85)),
+                url('https://via.placeholder.com/1500x700/1A237E/FFFFFF?text=Barbosatech+Assistência+Técnica');
+    background-size: cover;
+    background-position: center;
+    color: var(--color-text-light);
+    padding: 120px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 4.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.hero-section h2 {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero-section .highlight {
+    color: var(--color-warning);
+}
+
+.hero-section p {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+/* --- SERVIÇOS --- */
+.services-section {
+    padding: 80px 0;
+    text-align: center;
+    background-color: white;
+}
+
+.services-section h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5em;
+    color: var(--color-primary);
+    margin-bottom: 50px;
+}
+
+.service-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: var(--color-background);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    transition: 0.3s;
+    border-bottom: 5px solid var(--color-primary);
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--color-accent);
+}
+
+.service-card i {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    color: var(--color-accent);
+}
+
+/* --- SEÇÃO VANTAGENS --- */
+.vantagens-section {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+    padding: 70px 0;
+    text-align: center;
+}
+
+.vantagens-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.vantagens-grid p {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+    flex-basis: calc(50% - 15px);
+    display: flex;
+    align-items: center;
+}
+
+/* --- SEÇÃO DE VENDAS (AJUSTADA) --- */
+.venda-section {
+    padding: 80px 0;
+    background-color: var(--color-background);
+    text-align: center;
+}
+
+.products-grid {
+    display: grid;
+    /* Isso faz os itens se ajustarem sozinhos conforme o espaço */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+    justify-items: center; /* Centraliza os cards no grid */
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 320px; /* Evita que o card fique gigante em telas grandes */
+    overflow: hidden;
+    transition: 0.3s;
+    border-bottom: 5px solid var(--color-primary);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.product-image {
+    width: 100%;
+    height: 220px; /* Altura fixa para manter o padrão visual */
+    object-fit: cover; /* Faz a imagem preencher sem esticar */
+    background-color: #eee;
+}
+
+.product-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Faz o conteúdo ocupar o espaço para alinhar os botões */
+}
+
+.product-badge {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.7em;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 10px;
+    align-self: flex-start;
+}
+
+.product-card h4 {
+    font-size: 1.3em;
+    color: var(--color-primary);
+    margin-bottom: 10px;
+    min-height: 50px; /* Garante que títulos de 2 linhas não quebrem o grid */
+}
+
+.product-specs {
+    font-size: 0.85em;
+    color: #666;
+    margin-bottom: 15px;
+    list-style: none;
+    flex-grow: 1;
+}
+
+.product-price {
+    font-size: 1.6em;
+    font-weight: 900;
+    color: var(--color-text);
+    margin-bottom: 15px;
+}
+
+.btn-buy {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-size: 0.85em;
+}
+
+/* --- SECTION CTA E MAPA --- */
+.cta-section {
+    background-color: var(--color-secondary);
+    color: var(--color-text-light);
+    padding: 70px 0;
+    text-align: center;
+}
+
+.location-section { padding: 80px 0; background: white; text-align: center; }
+
+footer {
+    background-color: var(--color-text);
+    color: #bbb;
+    padding: 30px 0;
+    text-align: center;
+}
+
+/* --- BOTÕES FIXADOS --- */
+.fixed-buttons {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn-fixed {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.8em;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.btn-fixed.whatsapp { background-color: var(--color-whatsapp); }
+.btn-fixed.instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 768px) {
+    .hero-section h1 { font-size: 2.5em; }
+    .hero-section h2 { font-size: 1.5em; }
+    .vantagens-grid p { flex-basis: 100%; }
+    .products-grid { grid-template-columns: 1fr; } /* No celular fica um por linha bem centralizado */
+}
